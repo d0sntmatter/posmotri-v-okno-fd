@@ -153,6 +153,8 @@ ol {
 }
 
 .search-form__checkbox-list {
+  display: flex;
+  gap: 5px;
   justify-content: space-between;
 }
 
@@ -248,16 +250,11 @@ ol {
   overflow: hidden;
 }
 
-.search-form__checkbox-list {
-  display: flex;
-  gap: 5px;
-}
-
 .search-form__pseudo-checkbox {
   width: 19px;
   height: 19px;
   border: 1px solid #fff;
-  padding: 1px; 
+  padding: 1px;
 }
 
 .search-form__pseudo-checkbox::after {
